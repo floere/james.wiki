@@ -12,4 +12,4 @@ h2. Dialogue ideas
 
 h2. Contributions
 
-* "Eloy Durán":http://github.com/alloy: Cleaning & correctifying!
+* "Eloy Durán":http://github.com/alloy: Cleaning & correctifying, "Ideas" idea!
