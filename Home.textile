@@ -2,6 +2,8 @@ h1. James
 
 h2. Dialogue ideas
 
+Please just add your own – it's a wiki, you know? :)
+
 * *Train table*: "When does the next train to X leave?", "Do I have a chance of reaching the next train?"
 * *Shopping list*: "James, can you find me some vegetarian recipes?" "Something with pasta." (by Eloy)
 * *Weather*: "What will the weather be today?", "Will it be raining?"
