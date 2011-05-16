@@ -11,7 +11,7 @@ Please just add your own – -strike through- if done.
 * *Quote of the day*: "What is the quote of the day?"
 * *Twitter*: "Read me the latest unread tweets.", "Read me my mentions." (inside Twitter dialogue)
 * *News*: "What's in the papers today?", "What does the New York Times' front page say?"
-* *Magic Eight Ball*: "(Should I marry X?) Roll the eight ball, please!" – "Maybe." – "Damnit, James!" 
+* -*Magic Eight Ball*: "(Should I marry X?) Roll the eight ball, please!" – "Maybe." – "Damnit, James!"- 
 * *Banking*: "What’s the balance of X’s account?"
 * *Downloading*: "Please download [NAME] from [iTunes|BitTorrent|usenet]", "With subtitles?", "Yes please".
 * *Music*: "James, I’d like some proper beating.", "James, please play some romantic music [plays Keith Sweat]" (iTunes/Spotify).
