@@ -1,5 +1,15 @@
 h1. James
 
+h2. Dialogue ideas
+
+* Train table: "When does the next train to X leave?"
+* Shopping list: "James, can you find me some vegetarian recipes?" "Something with pasta." (by Eloy)
+* Weather: "What will the weather be today?"
+* Quote of the day: "What is the quote of the day?"
+* Twitter: "Read me the latest unread tweets."
+* News: "What's in the papers today?"
+* Eight Ball: "(Should I marry X?) Roll the eight ball, please!" – "Maybe." – "Damnit, James!" 
+
 h2. Contributions
 
 * "Eloy Durán":http://github.com/alloy: Cleaning & correctifying!
