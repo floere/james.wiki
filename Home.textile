@@ -2,7 +2,7 @@ h1. James
 
 h2. Dialogue ideas
 
-Please just add your own – it's a wiki, you know? :)
+Please just add your own – -strike through- if done.
 
 * -*Time*: "What time is it?"-
 * *Train table*: "When does the next train to X leave?", "Do I have a chance of reaching the next train?"
