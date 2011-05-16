@@ -2,6 +2,7 @@ h1. James
 
 h2. Dialogue ideas
 
+* -Time: "What time is it?"-
 * Train table: "When does the next train to X leave?"
 * Shopping list: "James, can you find me some vegetarian recipes?" "Something with pasta." (by Eloy)
 * Weather: "What will the weather be today?"
