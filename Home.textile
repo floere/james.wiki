@@ -11,7 +11,7 @@ h2. Dialogue ideas
 * Eight Ball: "(Should I marry X?) Roll the eight ball, please!" – "Maybe." – "Damnit, James!" 
 * Banking: "What’s the balance of X’s account?"
 * Downloading: "Please download [NAME] from [iTunes|BitTorrent|usenet]", "With subtitles?", "Yes please".
-* Music: "James, I’d like some proper beating.", "James, please play some romantic music" (iTunes/Spotify).
+* Music: "James, I’d like some proper beating.", "James, please play some romantic music [plays Keith Sweat]" (iTunes/Spotify).
 
 h2. Contributions
 
