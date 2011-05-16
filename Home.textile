@@ -2,7 +2,6 @@ h1. James
 
 h2. Dialogue ideas
 
-* -Time: "What time is it?"-
 * Train table: "When does the next train to X leave?"
 * Shopping list: "James, can you find me some vegetarian recipes?" "Something with pasta." (by Eloy)
 * Weather: "What will the weather be today?"
@@ -10,6 +9,9 @@ h2. Dialogue ideas
 * Twitter: "Read me the latest unread tweets."
 * News: "What's in the papers today?"
 * Eight Ball: "(Should I marry X?) Roll the eight ball, please!" – "Maybe." – "Damnit, James!" 
+* Banking: "What’s the balance of X’s account?"
+* Downloading: "Please download [NAME] from [iTunes|BitTorrent|usenet]?"
+* Music: "James, I’d like some proper beating.", "James, please play some romantic music" (iTunes/Spotify).
 
 h2. Contributions
 
