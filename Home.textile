@@ -18,6 +18,8 @@ Please just add your own – -strike through- if done.
 * *Jokes*: "Tell me a joke" - "A neutrino walks through a bar."
 * *Github*: "How many pull requests are waiting for me?", "Something in my inbox?"
 * *Analytics*: "How many pageviews did I get today?"
+* *Reminder*: "Remind me at 3 o'clock"
+* *Stocks*: "How are my stocks doing?" – "AAPL is 3 percent up today."
 
 h2. Contributions
 
