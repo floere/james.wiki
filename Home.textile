@@ -18,7 +18,7 @@ Please just add your own – -strike through- if done.
 * -*Jokes*: "Tell me a joke" - "A neutrino walks through a bar."- (see examples folder)
 * *Github*: "How many pull requests are waiting for me?", "Something in my inbox?", "Any news on Github?"
 * *Analytics*: "How many pageviews did I get today?"
-* *Reminder*: "Remind me at 3 o'clock"
+* -*Reminder*: "Remind me at 3 o'clock"-
 * -*Stocks*: "How are my stocks doing?" – "AAPL is 3 percent up today."- (see examples folder)
 
 h2. Contributions
