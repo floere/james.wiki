@@ -5,6 +5,7 @@ h2. Dialog ideas
 Please just add your own – -strike through- if done (added to examples folder).
 
 * -*Time*: "What time is it?"- (see examples folder)
+* *TODOs*: "What are my goals today?", "What are my tasks today?", "I've finished gardening, what's next?"
 * *Train table*: "When does the next train to X leave?", "Do I have a chance of reaching the next train?"
 * *Shopping list*: "James, can you find me some vegetarian recipes?" "Something with pasta." (by Eloy)
 * *Weather*: "What will the weather be today?", "Will it be raining?"
