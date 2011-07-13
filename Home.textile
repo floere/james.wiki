@@ -1,5 +1,7 @@
 h1. James
 
+UPDATE: There is a "Code Brawl":http://codebrawl.com/contests/james-your-very-own-voice-commanded-servant on!
+
 h2. Dialog ideas
 
 Please just add your own – -strike through- if done (added to examples folder).
