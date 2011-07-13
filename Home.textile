@@ -4,7 +4,7 @@ h2. Dialog ideas
 
 Please just add your own – -strike through- if done (added to examples folder).
 
-* *Hamster*: Hook James up to an Asterisk server, call home "Please feed the hamster." *whirring* "Done, Sir."
+* *Hamster*: Hook James up to an Asterisk server, call home "Please feed the hamster." *whirring* *bing* "Done, Sir."
 * -*Time*: "What time is it?"- (see examples folder)
 * *TODOs*: "What are my goals today?", "What are my tasks today?", "I've finished gardening, what's next?"
 * *Train table*: "When does the next train to X leave?", "Do I have a chance of reaching the next train?"
