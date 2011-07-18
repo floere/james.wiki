@@ -29,3 +29,4 @@ Please just add your own – -strike through- if done (added to examples folder)
 h2. Contributions
 
 * "Eloy Durán":http://github.com/alloy: Cleaning & correctifying, "Ideas" idea!
+* "Mark Rada":http://github.com/ferrous26: Documentation, bug fixes!
