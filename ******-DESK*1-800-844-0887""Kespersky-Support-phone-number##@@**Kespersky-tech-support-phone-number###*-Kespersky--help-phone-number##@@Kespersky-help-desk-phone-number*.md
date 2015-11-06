@@ -1,1 +1,0 @@
-****** DESK*1 800 844 0887""Kespersky Support phone number##@@**Kespersky tech support phone number###* Kespersky  help phone number##@@Kespersky help desk phone number*
